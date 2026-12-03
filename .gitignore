@@ -1,0 +1,22 @@
+# Gradle / build output
+.gradle/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# IDE
+*.iml
+.idea/
+.DS_Store
+
+# Signing material — never commit these
+keystore.properties
+*.jks
+*.keystore
+!debug.keystore
+
+# Env
+.env
